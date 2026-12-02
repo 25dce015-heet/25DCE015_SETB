@@ -1,1 +1,3 @@
 
+To execute the code use 
+java -cp out kitchen.app.Main
